@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/blog/:slug(reading-the-ala-lc-transliteration|the-qiraat-different-recitations-of-the-quran|tajweed-rules-explained-for-beginners|quran-symbols-and-stopping-signs-explained|lead-the-prayer-memorize-juz-amma)",
+      "destination": "https://hayyaprayer.com/blog/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug(reading-the-ala-lc-transliteration|the-qiraat-different-recitations-of-the-quran|tajweed-rules-explained-for-beginners|quran-symbols-and-stopping-signs-explained|lead-the-prayer-memorize-juz-amma)/",
+      "destination": "https://hayyaprayer.com/blog/:slug",
+      "permanent": true
+    },
+    { "source": "/blog", "destination": "https://hayyaprayer.com/blog/", "permanent": true },
+    { "source": "/blog/", "destination": "https://hayyaprayer.com/blog/", "permanent": true }
+  ]
+}
